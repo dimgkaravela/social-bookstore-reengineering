@@ -1,0 +1,55 @@
+HELP.md
+
+# Maven / Java build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Keep Maven wrapper jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Maven target/build folders inside source folders, if any
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Local configuration / secrets
+.env
+application-local.properties
+application-dev.properties
+
+# Logs
+*.log
+
+# STS / Eclipse
+.apt_generated/
+.factorypath
+.springBeans
+.sts4-cache/
+.metadata/
+bin/
+.settings/
+.classpath
+.project
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
